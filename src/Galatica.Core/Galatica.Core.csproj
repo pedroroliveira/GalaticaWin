@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Lógica pura do jogo: sem MonoGame, sem dependências externas. Testável isoladamente. -->
+  <PropertyGroup>
+    <RootNamespace>Galatica.Core</RootNamespace>
+    <AssemblyName>Galatica.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Galatica.Tests" />
+  </ItemGroup>
+</Project>
